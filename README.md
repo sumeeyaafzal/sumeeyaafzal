@@ -66,7 +66,7 @@ I specialize in custom website development, WordPress themes and plugins, Shopif
 | EBI Technology | [View Website](https://ebitechnology.com/) |
 | Maison Link | [View Website](https://maison-link.com/) |
 | UK & Co | [View Website](https://ukandco.pk/) |
-| Cyan Clothing | [View Website](https://cyanclothing.co.uk/) |
+| Cyan Clothing (Shopify) | [View Website](https://cyanclothing.co.uk/) |
 | Style Look Online (Shopify) | [View Website](https://stylelookonline.com/) |
 
 ## 🌐 Let's Connect
